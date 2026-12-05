@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Local application database
+data/db.json
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary and backup files
+*.bak
+data/*.tmp.json
+
+# OS files
+.DS_Store
+Thumbs.db

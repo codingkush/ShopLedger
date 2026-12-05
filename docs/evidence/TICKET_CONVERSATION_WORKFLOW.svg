@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">ShopLedger independent ticket conversations and consolidated evidence</title>
+  <desc id="desc">Three independent workstreams. Ticket 1 flows to its separate focused conversation and the contributor's prompt. Ticket 2 flows to a fresh conversation dedicated to the ticket and the unchanged Codex Workshop prompt. Ticket 3 flows to its separate focused conversation and the contributor's prompt. Each contributes verified engineering evidence to one package; no conversation context is shared.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#64748b"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; fill: #172033; }
+      .title { font-size: 27px; font-weight: 700; }
+      .subtitle { font-size: 15px; fill: #475569; }
+      .lane-title { font-size: 17px; font-weight: 700; }
+      .label { font-size: 14px; font-weight: 700; }
+      .body { font-size: 14px; }
+      .small { font-size: 13px; }
+      .muted { fill: #475569; }
+      .footer-title { font-size: 19px; font-weight: 700; fill: #ffffff; }
+      .footer-body { font-size: 14px; fill: #e2e8f0; }
+      .box { fill: #ffffff; stroke: #94a3b8; stroke-width: 1.5; rx: 10; }
+      .flow { fill: none; stroke: #64748b; stroke-width: 2; marker-end: url(#arrow); }
+      .merge { fill: none; stroke: #94a3b8; stroke-width: 1.5; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="800" fill="#f8fafc"/>
+  <text x="44" y="48" class="title">ShopLedger · Three Independent Ticket Conversations</text>
+  <text x="44" y="76" class="subtitle">Each ticket has its own focused context and prompt source. Work products converge only in the evidence package.</text>
+
+  <!-- Ticket 1: independent prompt and conversation -->
+  <rect x="32" y="108" width="1128" height="152" rx="15" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+  <text x="52" y="135" class="lane-title">Ticket 1 · Invoice totals and GST reconciliation</text>
+  <rect x="52" y="153" width="172" height="84" class="box"/>
+  <text x="68" y="178" class="label">Ticket 1</text>
+  <text x="68" y="201" class="body">Invoice / GST issue</text>
+  <text x="68" y="222" class="small muted">Independent workstream</text>
+  <path d="M232 195 H266" class="flow"/>
+  <rect x="278" y="153" width="244" height="84" class="box"/>
+  <text x="296" y="178" class="label">Independent conversation</text>
+  <text x="296" y="201" class="body">Focused on Ticket 1</text>
+  <text x="296" y="222" class="small muted">No cross-ticket context flow</text>
+  <path d="M530 195 H564" class="flow"/>
+  <rect x="576" y="153" width="260" height="84" rx="10" fill="#dbeafe" stroke="#60a5fa" stroke-width="1.5"/>
+  <text x="594" y="178" class="label">My own prompt</text>
+  <text x="594" y="201" class="body">Contributor-authored</text>
+  <text x="594" y="222" class="small muted">Original wording unavailable</text>
+  <path d="M844 195 H878" class="flow"/>
+  <rect x="890" y="153" width="244" height="84" class="box"/>
+  <text x="908" y="178" class="label">Verified contribution</text>
+  <text x="908" y="201" class="body">Eight-order invoice checks</text>
+  <text x="908" y="222" class="small muted">Tested calculation outcomes</text>
+
+  <!-- Ticket 2: fresh conversation and unchanged workshop prompt -->
+  <rect x="32" y="278" width="1128" height="166" rx="15" fill="#f5f3ff" stroke="#8b5cf6" stroke-width="2.5"/>
+  <text x="52" y="305" class="lane-title">Ticket 2 · Order history dates and Khata settlements</text>
+  <rect x="52" y="323" width="172" height="96" rx="10" fill="#ffffff" stroke="#a78bfa" stroke-width="1.5"/>
+  <text x="68" y="349" class="label">Ticket 2</text>
+  <text x="68" y="372" class="body">Dates / settlement</text>
+  <text x="68" y="394" class="small muted">Independent workstream</text>
+  <path d="M232 371 H266" class="flow"/>
+  <rect x="278" y="323" width="244" height="96" rx="10" fill="#ffffff" stroke="#a78bfa" stroke-width="1.5"/>
+  <text x="296" y="349" class="label">Fresh conversation</text>
+  <text x="296" y="372" class="body">Dedicated to Ticket 2</text>
+  <text x="296" y="394" class="small muted">No unrelated ticket context</text>
+  <path d="M530 371 H564" class="flow"/>
+  <rect x="576" y="323" width="260" height="96" rx="10" fill="#ede9fe" stroke="#8b5cf6" stroke-width="1.8"/>
+  <text x="594" y="349" class="label">Codex Workshop prompt</text>
+  <text x="594" y="372" class="body">Used exactly as supplied</text>
+  <text x="594" y="394" class="small muted">Original wording preserved</text>
+  <path d="M844 371 H878" class="flow"/>
+  <rect x="890" y="323" width="244" height="96" class="box"/>
+  <text x="908" y="349" class="label">Verified contribution</text>
+  <text x="908" y="372" class="body">Date / settlement tests</text>
+  <text x="908" y="394" class="small muted">Covered by regression tests</text>
+
+  <!-- Ticket 3: independent prompt and conversation -->
+  <rect x="32" y="462" width="1128" height="152" rx="15" fill="#ecfdf5" stroke="#86efac" stroke-width="1.5"/>
+  <text x="52" y="489" class="lane-title">Ticket 3 · Stock availability and cancellation restoration</text>
+  <rect x="52" y="507" width="172" height="84" class="box"/>
+  <text x="68" y="532" class="label">Ticket 3</text>
+  <text x="68" y="555" class="body">Stock / cancellation</text>
+  <text x="68" y="576" class="small muted">Independent workstream</text>
+  <path d="M232 549 H266" class="flow"/>
+  <rect x="278" y="507" width="244" height="84" class="box"/>
+  <text x="296" y="532" class="label">Independent conversation</text>
+  <text x="296" y="555" class="body">Focused on Ticket 3</text>
+  <text x="296" y="576" class="small muted">No cross-ticket context flow</text>
+  <path d="M530 549 H564" class="flow"/>
+  <rect x="576" y="507" width="260" height="84" rx="10" fill="#dcfce7" stroke="#4ade80" stroke-width="1.5"/>
+  <text x="594" y="532" class="label">My own prompt</text>
+  <text x="594" y="555" class="body">Contributor-authored</text>
+  <text x="594" y="576" class="small muted">Original wording unavailable</text>
+  <path d="M844 549 H878" class="flow"/>
+  <rect x="890" y="507" width="244" height="84" class="box"/>
+  <text x="908" y="532" class="label">Verified contribution</text>
+  <text x="908" y="555" class="body">Inventory / cancel tests</text>
+  <text x="908" y="576" class="small muted">In-memory regression cases</text>
+
+  <!-- Evidence aggregation only: conversation contexts remain independent. -->
+  <path d="M1134 195 H1174" class="merge"/>
+  <path d="M1134 371 H1174" class="merge"/>
+  <path d="M1134 549 H1174" class="merge"/>
+  <path d="M1174 195 V638" class="merge"/>
+  <path d="M1174 638 V716 H960" class="flow"/>
+  <rect x="280" y="672" width="680" height="88" rx="16" fill="#172033" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="620" y="706" text-anchor="middle" class="footer-title">Consolidated Engineering Evidence Package</text>
+  <text x="620" y="733" text-anchor="middle" class="footer-body">Combines verified outcomes · does not combine conversation context</text>
+</svg>
